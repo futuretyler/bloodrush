@@ -1,8 +1,10 @@
 # Bloodrush
 
-Bloodrush is a game engine written in [Blood](https://github.com/anomalyco/blood). People, scripts, and AI agents play by the same rules. Bloodrush records each move so you can replay a game or try a different ending. Your program handles input, graphics, and sound.
+Bloodrush is a small library for the rules of a game, written in [Blood](https://github.com/anomalyco/blood). It handles whose turn it is, what each player can see, and what they can do. A player can be a person, a script, or an AI agent. Bloodrush records each move, so you can replay a game or rewind it and try a different ending.
 
-A game can run [in memory](#play-and-replay-a-game), [in a file shared by several processes](#share-a-world), or [in a web page](#put-it-in-a-web-page). If you already have a game engine, you can [keep your own state](#keep-your-own-engine).
+You bring the graphics, sound, and input. If you already have an engine, you can [keep your own state](#keep-your-own-engine) and use only the views and choices. Otherwise, a game can run [in memory](#play-and-replay-a-game), [in a file shared by several processes](#share-a-world), or [in a web page](#put-it-in-a-web-page).
+
+This is an early experiment, and Blood itself is in alpha, so expect things to change.
 
 ## Try liar's dice
 
